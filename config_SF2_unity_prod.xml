@@ -56,17 +56,32 @@
         </notifications>
     </settings>
     <packs>
-        <!--android, huawei 2.26.0-->
-        <item Name="CLANS" Url="https://ec2.sf2cdn.workers.dev/clans" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="70107636" Hash="BBE1E8B6C29EDEE638EB245F8BE33569"/>
-        <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="C6BB061ACCFFBCB2E099C7C0576C6B6A"/>        
-        <item Name="ZONE_RAID" Url="https://ec2.sf2cdn.workers.dev/zone_raid" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="85884196" Hash="BFF81520D621C7D28595315DDA8876A8"/>
+      <item Name="ANIMATIONS" Url="https://ec2.sf2cdn.workers.dev/animations" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="2401906" Hash="13C512EA530447CA7B24F47C592E4D36" />
+      <item Name="AUDIO_LEGACY" Url="https://ec2.sf2cdn.workers.dev/audio_legacy" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15203233" Hash="3ECC83510364E919B84C611BCA49A00B" />
+      <item Name="AVATARS" Url="https://ec2.sf2cdn.workers.dev/avatars" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1484071" Hash="B86CF7A84E66142D6FDAC8A41C196DC3" />
+      <item Name="BATTLE_ICONS" Url="https://ec2.sf2cdn.workers.dev/battle_icons" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1224133" Hash="85F53E3B6D42D8B04575CDFE5FDB6F80" />
+      <item Name="BATTLEPASS" Url="https://ec2.sf2cdn.workers.dev/battlepass" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1784439" Hash="F5303B4904DD62C909E0FF9C96EA684F" />
+      <item Name="FIGHT_CUSTOMIZATION" Url="https://ec2.sf2cdn.workers.dev/fight_customization" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1043458" Hash="9B26643B73B8A2C731EFC9F33D492205" />
+      <item Name="LOCATIONS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/locations_legacy" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="19745827" Hash="9BDEB691D17F017825FED40B2063B379" />
+      <item Name="LOCATIONS_V4" Url="https://ec2.sf2cdn.workers.dev/locations_v4" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="7691224" Hash="53E022E6546FD51FADBD78CA6C1D15C3" />
+      <item Name="NEW_YEAR_2026" Url="https://ec2.sf2cdn.workers.dev/new_year_2026" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3531534" Hash="1874E03C22D820AAFAB382B52B98067C" />
+      <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="13898043" Hash="1A657E1685AF276AC0A59DC876BCF946" />
+      <item Name="MODELS_EVENTS" Url="https://ec2.sf2cdn.workers.dev/models_events" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="10098985" Hash="85BDFA9E31A324826FE909161FB4914F" />
+      <item Name="MODELS_SETS" Url="https://ec2.sf2cdn.workers.dev/models_sets" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="11842983" Hash="7B36571092D43FB6CE533461E1442A05" />
+      <item Name="RUNTIME_CONFIGS" Url="https://ec2.sf2cdn.workers.dev/runtime_configs" MinVersion="3.8.8" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3535676" Hash="669CE52DB4523DC5CF8880342EFC26F6" />
+      <item Name="SEQUENCES" Url="https://ec2.sf2cdn.workers.dev/sequences" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="4994453" Hash="BC7F45073622FCF432C26C6049FEC261" />
+      <item Name="UI_ITEMS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/ui_items_legacy" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="47191738" Hash="C2422ABC86F8C332FA0A000467063886" />
+      <item Name="UI_RAID_ATLASES" Url="https://ec2.sf2cdn.workers.dev/ui_raid_atlases" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="12537319" Hash="EBA63EEB0DE65DD56DF11F61C8A7A91F" />
+      <item Name="UI_RAID_ITEMS" Url="https://ec2.sf2cdn.workers.dev/ui_raid_items" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="4105468" Hash="DA6B815865C6867C41404D0A9E6ECA77" />
+      <item Name="V4_ASSETS" Url="https://ec2.sf2cdn.workers.dev/v4_assets" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="19342547" Hash="B720AF9CF53A96A7EA6EE97EBDBA337B" />
+      <item Name="VFX_LEGACY" Url="https://ec2.sf2cdn.workers.dev/vfx_legacy" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="36699588" Hash="99359D02E7CBD0808861F6FD73047AB8" />
+      <item Name="VFX_V4" Url="https://ec2.sf2cdn.workers.dev/vfx_v4" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="8057010" Hash="60BA27C174EA31AB8A0C5C4680D71A67" />      
     </packs>
     <price>       
     </price>
     <currency>
         <item ID="1" Name="Gold" Alias="money" />
-        <item ID="2" Name="Bonus" Alias="bonus" />
-        <item ID="3" Name="StarterPack" Alias="starterpack" Gems="30" />
+        <item ID="2" Name="Bonus" Alias="bonus" />        
         <item ID="4" Name="UnlimitedEnergy" Alias="unlimitedenergy" />      
     </currency>
     <payments>
