@@ -67,7 +67,8 @@
       <item Name="NEW_YEAR_2026" Url="https://ec2.sf2cdn.workers.dev/new_year_2026" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3531534" Hash="1874E03C22D820AAFAB382B52B98067C" />
       <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="13898043" Hash="1A657E1685AF276AC0A59DC876BCF946" />
       <item Name="MODELS_EVENTS" Url="https://ec2.sf2cdn.workers.dev/models_events" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="10098985" Hash="85BDFA9E31A324826FE909161FB4914F" />
-      <item Name="MODELS_SETS" Url="https://ec2.sf2cdn.workers.dev/models_sets" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="11842983" Hash="7B36571092D43FB6CE533461E1442A05" />      
+      <item Name="MODELS_SETS" Url="https://ec2.sf2cdn.workers.dev/models_sets" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="11842983" Hash="7B36571092D43FB6CE533461E1442A05" />
+      <item Name="RUNTIME_CONFIGS" Url="https://ec2.sf2cdn.workers.dev/runtime_configs" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3535676" Hash="6AB1526AFF4DF865C10227EA8DBBA241"/>
       <item Name="SEQUENCES" Url="https://ec2.sf2cdn.workers.dev/sequences" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="4994453" Hash="BC7F45073622FCF432C26C6049FEC261" />
       <item Name="UI_ITEMS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/ui_items_legacy" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="47191738" Hash="C2422ABC86F8C332FA0A000467063886" />
       <item Name="UI_RAID_ATLASES" Url="https://ec2.sf2cdn.workers.dev/ui_raid_atlases" MinVersion="4.0.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="12537319" Hash="EBA63EEB0DE65DD56DF11F61C8A7A91F" />
