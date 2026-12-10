@@ -56,9 +56,15 @@
         </notifications>
     </settings>
     <packs>        
-        <item Name="CLANS" Url="https://ec2.sf2cdn.workers.dev/clans" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="70107636" Hash="BBE1E8B6C29EDEE638EB245F8BE33569"/>
-        <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="C6BB061ACCFFBCB2E099C7C0576C6B6A"/>        
-        <item Name="ZONE_RAID" Url="https://ec2.sf2cdn.workers.dev/zone_raid" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="85884196" Hash="BFF81520D621C7D28595315DDA8876A8"/>
+      <item Name="ANIMATIONS" Url="https://ec2.sf2cdn.workers.dev/animations" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="18216961" Hash="E5E9DD2CC1DF1BB4F53BD1894B2C2894"/>      
+      <item Name="AUDIO" Url="https://ec2.sf2cdn.workers.dev/audio" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="72100249" Hash="CC8F81757E1C570C779B5E6DF0015E20"/>
+      <item Name="ITEMS" Url="https://ec2.sf2cdn.workers.dev/items" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="73508542" Hash="E73DECAF2B997F31E34AAB11697AE19D"/>
+      <item Name="LOCATIONS" Url="https://ec2.sf2cdn.workers.dev/locations" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="27177344" Hash="0C61126E68B638CF6409CC71B2425675"/>
+      <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="43964797" Hash="25BE9374D0EE514F9AEFBA3E25B871C0"/>
+      <item Name="TECHNICAL" Url="https://ec2.sf2cdn.workers.dev/technical" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="26341807" Hash="0E3F303AD3B7F4A68936E2D77DAB5B00"/>
+      <item Name="USERS" Url="https://ec2.sf2cdn.workers.dev/users" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3626518" Hash="2A4FB5A86F1E6CA1EF5E8B9DDDBFC3AA"/>     
+      <item Name="VFX" Url="https://ec2.sf2cdn.workers.dev/vfx" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="125743558" Hash="F833C17DF3E882BAF282C14773B2A0C6"/>
+      <item Name="EVENT" Url="https://ec2.sf2cdn.workers.dev/event" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="7707078" Hash="7445630E9C899D2940F6ADB7F18FB185"/>
     </packs>
     <price />
     <currency>
