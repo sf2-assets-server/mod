@@ -56,7 +56,7 @@
         </notifications>
     </settings>
     <packs>        
-    <item Name="CLANS" Url="https://ec2.sf2cdn.workers.dev/clans" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="18216961" Hash="2E2D10EAC72CD80F5328461840ECB67C"/>
+    <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="C6BB061ACCFFBCB2E099C7C0576C6B6A"/>
     </packs>
     <price />
     <currency>
