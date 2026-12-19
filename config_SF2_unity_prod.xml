@@ -55,7 +55,8 @@
             <item ResheduleNotificationEnabled="0" ResheduleNotificationDelay="0" PlatformID="11" />
         </notifications>
     </settings>
-    <packs>           
+    <packs>        
+    <item Name="ZONE_6" Url="https://ec2.sf2cdn.workers.dev/zone_6" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="17107636" Hash="2E2D10EAC72CD80F5328461840ECB67C"/>
     </packs>
     <price />
     <currency>
