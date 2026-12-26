@@ -55,8 +55,7 @@
             <item ResheduleNotificationEnabled="0" ResheduleNotificationDelay="0" PlatformID="11" />
         </notifications>
     </settings>
-    <packs>        
-    <item Name="CONFIGS" Url="https://ec2.sf2cdn.workers.dev/CONFIGS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="4946501" Hash="5B7C2C97856B5894C3A26C1DBC0F1887" />
+    <packs>    
     <item Name="ANIMATIONS" Url="https://ec2.sf2cdn.workers.dev/ANIMATIONS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1540767" Hash="D5E5144F3DA2E36055B55871C46B5C05" />
     <item Name="ANIMATIONS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/ANIMATIONS_LEGACY" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1438071" Hash="597CFB02E5D1B426977B92AF223BE473" />
     <item Name="MODELS_ITEMS" Url="https://ec2.sf2cdn.workers.dev/MODELS_ITEMS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="6431922" Hash="5973A7EB6C60D15C5FE6D1B51DE08724" />
