@@ -56,7 +56,35 @@
         </notifications>
     </settings>
     <packs>        
-    <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="C6BB061ACCFFBCB2E099C7C0576C6B6A"/>
+    <item Name="CONFIGS" Url="https://ec2.sf2cdn.workers.dev/CONFIGS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="4946501" Hash="BDA2FE768226BDEBA28B23E6BA895003" />
+    <item Name="ANIMATIONS" Url="https://ec2.sf2cdn.workers.dev/ANIMATIONS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1540767" Hash="D5E5144F3DA2E36055B55871C46B5C05" />
+    <item Name="ANIMATIONS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/ANIMATIONS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1438071" Hash="597CFB02E5D1B426977B92AF223BE473" />
+    <item Name="MODELS_ITEMS" Url="https://ec2.sf2cdn.workers.dev/MODELS_ITEMS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="6431922" Hash="5973A7EB6C60D15C5FE6D1B51DE08724" />
+    <item Name="MODELS_ITEMS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/MODELS_ITEMS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="14978827" Hash="B17CF78B28ABC59937195CB2B05BAD0E" />
+    <item Name="MODELS_SETS" Url="https://ec2.sf2cdn.workers.dev/MODELS_SETS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="9825215" Hash="0A71AEE617C52CF6B4AD9CB6A15DE3F3" />
+    <item Name="MODELS_SETS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/MODELS_SETS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="22769001" Hash="FA4FA68A09230EB30571DBFBAE4B43E2" />
+    <item Name="MODELS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/MODELS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="21575119" Hash="1AC88AF236820EDEA68767EA3F7F2991" />
+    <item Name="LOCATIONS" Url="https://ec2.sf2cdn.workers.dev/LOCATIONS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="5207134" Hash="0467107CAAA103AAB7EB0F285A1FE10F" />
+    <item Name="LOCATIONS_DOJO" Url="https://ec2.sf2cdn.workers.dev/LOCATIONS_DOJO" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="8609127" Hash="FE1DFD437313363CB62CDB40FCD28B3D" />
+    <item Name="LOCATIONS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/LOCATIONS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="17167198" Hash="488FD74F18D6AA2D7AE7311A8B67FCC2" />
+    <item Name="FIGHT_CUSTOMIZATION" Url="https://ec2.sf2cdn.workers.dev/FIGHT_CUSTOMIZATION" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="667678" Hash="337A8EC5D6AC64D024C89E384C59E549" />
+    <item Name="UI_AVATARS" Url="https://ec2.sf2cdn.workers.dev/UI_AVATARS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="540117" Hash="9EB4A9AE0CED6F50B753CD7B0475278D" />
+    <item Name="UI_AVATARS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/UI_AVATARS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1587766" Hash="21577428BB51A44B7E6DBFA43D4D6D0F" />
+    <item Name="UI_BATTLES" Url="https://ec2.sf2cdn.workers.dev/UI_BATTLES" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1449797" Hash="9AF2A40BF60B3406B862AB6BB6F02C97" />
+    <item Name="UI_BATTLE_ICONS" Url="https://ec2.sf2cdn.workers.dev/UI_BATTLE_ICONS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="2729846" Hash="FAC7607B05EDD2B0021333945EB7A1AB" />
+    <item Name="UI_MAPS" Url="https://ec2.sf2cdn.workers.dev/UI_MAPS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15291947" Hash="951C7FE56F5EF3DBBC3A909AC96797E8" />
+    <item Name="UI_CURRENCIES" Url="https://ec2.sf2cdn.workers.dev/UI_CURRENCIES" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1528669" Hash="1E781D8A134891A1C501CB4623E560D1" />
+    <item Name="UI_MISC" Url="https://ec2.sf2cdn.workers.dev/UI_MISC" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="17037391" Hash="A5D6C55688381C5C7DB31A10BDB79DF7" />
+    <item Name="UI_PERKS" Url="https://ec2.sf2cdn.workers.dev/UI_PERKS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3906759" Hash="6D61A224F7295130A602B1F6F930CABF" />
+    <item Name="UI_ITEMS" Url="https://ec2.sf2cdn.workers.dev/UI_ITEMS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="4068592" Hash="DAA2C8F975E1060064BFC422F7D5314F" />
+    <item Name="UI_ITEMS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/UI_ITEMS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="18503764" Hash="567D97187FFE658FD36670E534C2A362" />
+    <item Name="UI_SETS" Url="https://ec2.sf2cdn.workers.dev/UI_SETS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3248920" Hash="98C753F000ADC5C822130B7C30BD5474" />
+    <item Name="UI_SETS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/UI_SETS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="19378002" Hash="CAA3D6C97020C6EA1B1617F40BCCEBC0" />
+    <item Name="MUSICS" Url="https://ec2.sf2cdn.workers.dev/MUSICS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="33420626" Hash="2175CD997288DCDCB405986B81F30089" />
+    <item Name="SOUNDS" Url="https://ec2.sf2cdn.workers.dev/SOUNDS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="10856356" Hash="77173A6A3EB86D9A80FCA2CDC15DAC79" />
+    <item Name="VISUAL_EFFECTS" Url="https://ec2.sf2cdn.workers.dev/VISUAL_EFFECTS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="16703195" Hash="1EF87C6769F487C6CB71AA8A8E58CED1" />
+    <item Name="VISUAL_EFFECTS_LEGACY" Url="https://ec2.sf2cdn.workers.dev/VISUAL_EFFECTS_LEGACY" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="87870867" Hash="FE87A6223231673335A1C9FDEF3261AB" />
+    <item Name="EVENTS" Url="https://ec2.sf2cdn.workers.dev/EVENTS" MinVersion="1.2.5" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3359574" Hash="E9ECC642D8FA8B1153E48F53F4CA2767" />
     </packs>
     <price />
     <currency>
