@@ -57,7 +57,7 @@
     </settings>
     <packs>
       <item Name="CLANS" Url="https://ec2.sf2cdn.workers.dev/clans" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="70107636" Hash="BBE1E8B6C29EDEE638EB245F8BE33569"/>
-      <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="C6BB061ACCFFBCB2E099C7C0576C6B6A"/>
+      <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="E9DFF26785C9498F6388F4A5CE32C5C8"/>
       <item Name="ZONE_2" Url="https://ec2.sf2cdn.workers.dev/zone_2" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="18503764" Hash="567D97187FFE658FD36670E534C2A362"/>      
       <item Name="ZONE_3" Url="https://ec2.sf2cdn.workers.dev/zone_3" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="19378002" Hash="CAA3D6C97020C6EA1B1617F40BCCEBC0"/>      
       <item Name="ZONE_RAID" Url="https://ec2.sf2cdn.workers.dev/zone_raid" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="85884196" Hash="BFF81520D621C7D28595315DDA8876A8"/>    
