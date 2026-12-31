@@ -59,13 +59,7 @@
       <item Name="CLANS" Url="https://ec2.sf2cdn.workers.dev/clans" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="70107636" Hash="BBE1E8B6C29EDEE638EB245F8BE33569"/>
       <item Name="MODELS" Url="https://ec2.sf2cdn.workers.dev/models" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="E9DFF26785C9498F6388F4A5CE32C5C8"/>
       <item Name="ZONE_2" Url="https://ec2.sf2cdn.workers.dev/zone_2" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="18503764" Hash="567D97187FFE658FD36670E534C2A362"/>      
-      <item Name="ZONE_3" Url="https://ec2.sf2cdn.workers.dev/zone_3" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="19378002" Hash="CAA3D6C97020C6EA1B1617F40BCCEBC0"/>      
-      <item Name="ZONE_4" Url="https://ec2.sf2cdn.workers.dev/ANIMATIONS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1540767" Hash="621943224FF77E241E17656EBED07C71"/>
-      <item Name="ZONE_5" Url="https://ec2.sf2cdn.workers.dev/ANIMATIONS_LEGACY" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="1438071" Hash="E70BA855B597760F55B136E6E5A41C0A"/>
-      <item Name="ZONE_6" Url="https://ec2.sf2cdn.workers.dev/UI_SETS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3248920" Hash="98C753F000ADC5C822130B7C30BD5474" />
-      <item Name="ZONE_7" Url="https://ec2.sf2cdn.workers.dev/SOUNDS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="10856356" Hash="77173A6A3EB86D9A80FCA2CDC15DAC79" />
-      <item Name="ZONE_7_2" Url="https://ec2.sf2cdn.workers.dev/VISUAL_EFFECTS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="16703195" Hash="1EF87C6769F487C6CB71AA8A8E58CED1" />
-      <item Name="ZONE_7_3" Url="https://ec2.sf2cdn.workers.dev/UI_PERKS" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="3906759" Hash="6D61A224F7295130A602B1F6F930CABF" />
+      <item Name="ZONE_3" Url="https://ec2.sf2cdn.workers.dev/zone_3" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="19378002" Hash="CAA3D6C97020C6EA1B1617F40BCCEBC0"/>            
       <item Name="ZONE_RAID" Url="https://ec2.sf2cdn.workers.dev/zone_raid" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="85884196" Hash="BFF81520D621C7D28595315DDA8876A8"/>    
     </packs>
     <price />
